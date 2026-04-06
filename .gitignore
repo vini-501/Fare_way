@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js
+.next/
+out/
+
+# build artifacts
+dist/
+build/
+coverage/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# deployment and generated files
+.vercel/
+.turbo/
+.cache/
+next-env.d.ts
+
+# v0 / sandbox files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+next.user-config.*
